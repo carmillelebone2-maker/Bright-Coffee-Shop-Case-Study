@@ -1,4 +1,4 @@
-# bright-coffee-shop-case-study
+# Bright-Coffee-Shop-Case-Study
 Project: Bright Coffee Shop Case Study
 
 Course Provider: BrightLearn
